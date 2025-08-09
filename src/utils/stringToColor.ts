@@ -6,7 +6,7 @@ export function stringToColor(str: string): { color: string; isDark: boolean } {
 
   // Map has to OKLCH values
   const l = 0.3 + (Math.abs(hash % 55)) / 100; // Lightness
-  const c = 0.15; // Chroma
+  const c = 0.1; // Chroma
   const h = Math.abs(hash) % 360; // Hue angle
   const isDark = l < 0.55;
 
