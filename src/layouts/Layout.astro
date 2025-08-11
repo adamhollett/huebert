@@ -9,7 +9,10 @@
 	</head>
 	<body>
     <div class="container">
-      <h1>Huebert</h1>
+      <div class="title">
+        <h1>Huebert</h1>
+        <div>enter text and get a color</div>
+      </div>
       <slot />
     </div>
 	</body>
@@ -37,9 +40,8 @@
 	}
 
   h1 {
+    margin: 0;
     font-size: 8rem;
-    margin-bottom: 12rem;
-    opacity: 0.75;
   }
 
   .container {
@@ -48,5 +50,11 @@
     align-items: center;
     justify-content: center;
     min-height: 90dvh;
+  }
+
+  .title {
+    margin-bottom: 12rem;
+    text-align: center;
+    opacity: 0.75;
   }
 </style>
